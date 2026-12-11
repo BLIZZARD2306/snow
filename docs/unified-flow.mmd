@@ -1,0 +1,79 @@
+flowchart LR
+subgraph intake["01 · Human command"]
+chat["User request"] --> curator["Curator checklist interview"]
+curator --> ignition{"Interview complete?"}
+ignition -->|"No"| curator
+ignition -->|"HOTL 1 complete"| list["Ordered grocery blocks with item descriptors"]
+end
+subgraph assign["02 · Assignment and retrieval"]
+list --> manager["Manager: one instance per block"]
+manager --> tags[("DB 2: exact nametags and instance IDs")]
+tags --> lookup["Librarian: category then relevance retrieval"]
+lookup --> rag[("DB 1: existing Master Notes RAG via MCP")]
+rag --> exists{"Template available?"}
+exists -->|"Yes"| courier["Manager forwards opaque payload"]
+exists -->|"No"| draft["Agent drafts project-scoped candidate"]
+draft --> courier
+courier --> box["Agent box: nametag, chunks, scoped credential"]
+end
+subgraph production["03 · Sequential production"]
+box --> run["Execute current block only"]
+run --> usage{"External usage at 90 percent?"}
+usage -->|"Yes"| checkpoint["Checkpoint: task, state, stop point, blockers"]
+checkpoint --> swap["Replace instance; revoke old credential"]
+swap --> box
+usage -->|"No"| done{"Block complete?"}
+done -->|"No"| run
+done -->|"Yes"| next{"More blocks?"}
+next -->|"Yes"| manager
+next -->|"No"| qa["QA validation"]
+qa --> cyber["Cybersecurity validation"]
+cyber --> valid{"Validation passes?"}
+valid -->|"Yes"| deliver["Deliver artifacts to user"]
+valid -->|"No"| triage["Validator classifies code or spec issue"]
+triage --> revision{"Revision needed?"}
+revision -->|"No: documented dismissal"| qa
+revision -->|"Code"| fix["Responsible agent revises; bounded retries"]
+revision -->|"Spec"| replan["Curator revises affected blocks"]
+replan --> manager
+fix --> budget{"Retry budget remaining?"}
+budget -->|"Yes"| qa
+budget -->|"No"| failed["Failed run with diagnostics; no false success"]
+end
+subgraph escalation["04 · Tier escalation"]
+run -->|"Capability unavailable"| policy{"Saved project or global policy?"}
+policy -->|"Applicable"| chosen["Apply explicit policy"]
+policy -->|"None"| hold["HOTL 2: notify once; hold entire pipeline indefinitely"]
+hold --> choice{"Human choice"}
+choice --> lower["Lower tier: once or always"]
+choice --> local["Local: once or always; only when available"]
+lower --> chosen
+local --> chosen
+chosen --> config[("Librarian config: project override then global")]
+config --> box
+end
+subgraph reflection["05 · Reflection and administration"]
+deliver -.-> candidate["Librarian receives reusable candidate"]
+draft -.-> candidate
+candidate --> dupe{"Insert-only duplicate scan"}
+dupe -->|"Identical"| reuse["Reuse existing reference"]
+dupe -->|"New or improved"| scope{"New category or missing template?"}
+scope -->|"Yes"| temporary["Keep project-scoped; continue production"]
+temporary --> review["Admin reviews promotion"]
+review -->|"Approved"| append["Append permanent version"]
+review -->|"Rejected"| retained["Keep project-only"]
+scope -->|"No"| append
+append --> supersede["Mark predecessor superseded; retain history"]
+supersede --> rag
+append -.-> report["Routine, Review, Urgent report by fixed category rules"]
+temporary -.-> report
+report --> elaborate["Threaded elaborate reply reveals full report"]
+supersede -.-> deletion{"Explicit manual admin deletion approval?"}
+deletion -->|"No"| keep["Retain previous version"]
+deletion -->|"Yes"| remove["Audited deletion"]
+end
+style intake fill:#E5F1FF,stroke:#529DFF
+style assign fill:#EEE5FF,stroke:#9870CE
+style production fill:#EBF4D0,stroke:#8FA654
+style escalation fill:#FFE4E4,stroke:#C45D5D
+style reflection fill:#FFF1D1,stroke:#CAA247

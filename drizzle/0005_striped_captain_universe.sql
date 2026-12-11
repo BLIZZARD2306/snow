@@ -1,0 +1,1 @@
+ALTER TABLE `agent_access` ADD `token_cipher` text;

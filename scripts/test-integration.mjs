@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import {spawnSync} from 'node:child_process';
+const origin='http://localhost:5173';
+const auth=await fetch(origin+'/signin-with-chatgpt?return_to=/',{redirect:'manual'});const cookie=auth.headers.getSetCookie().map(s=>s.split(';')[0]).join('; ');
+async function request(path,body,extra={}){const r=await fetch(origin+path,{method:body?'POST':'GET',headers:{Cookie:cookie,Origin:origin,...(body?{'Content-Type':'application/json'}:{}),...extra},body:body?JSON.stringify(body):undefined});const text=await r.text();let data;try{data=JSON.parse(text)}catch{data={error:text}}return {status:r.status,data};}
+let r=await request('/api/factory',{action:'create',title:'SNOW integration verification',brief:'A test-only task with a core page.',features:['core'],interviewComplete:false});assert.equal(r.status,400);
+r=await request('/api/factory',{action:'create',title:'SNOW integration verification',brief:'A test-only task with a core page.',features:['core'],interviewComplete:true});assert.equal(r.status,201,JSON.stringify(r.data));const id=r.data.id;
+let list=await request('/api/factory');let p=list.data.projects.find(x=>x.id===id);assert.deepEqual(p.blocks.map(x=>x.role),['Frontend','QA','Cybersecurity']);assert.equal(p.status,'ready');
+r=await request('/api/agent/access');assert.equal(r.status,200);const provisioned=r.data.access.filter(x=>x.project_id===id);assert.equal(provisioned.length,3);assert.ok(provisioned.every(x=>!x.revoked_at&&!x.token&&!x.token_cipher&&!x.token_hash));
+const opened=await fetch(origin+'/api/agent/access',{method:'POST',headers:{Cookie:cookie,Origin:origin,'Content-Type':'application/json'},body:JSON.stringify({action:'open',projectId:id,instanceId:p.blocks[0].instanceId})});assert.equal(opened.status,200);
+const agentCookie=opened.headers.get('set-cookie')?.split(';')[0];assert.ok(agentCookie?.startsWith('snow_agent_token='));
+const agentView=await fetch(origin+'/api/agent/workspace',{headers:{Cookie:agentCookie}});assert.equal(agentView.status,200);assert.equal((await agentView.json()).assignment.instanceId,p.blocks[0].instanceId);
+r=await request('/api/agent/access',{action:'revoke',id:provisioned.find(x=>x.instance_id===p.blocks[0].instanceId).id});assert.equal(r.status,200);
+assert.equal((await fetch(origin+'/api/agent/workspace',{headers:{Cookie:agentCookie}})).status,401);
+r=await request('/api/messages',{sender:'Admin',recipient:'Agent',projectId:id,instanceId:p.blocks[0].instanceId,content:'Can you hear me while paused?'});assert.equal(r.status,200);assert.equal(r.data.wake.status,'paused');
+r=await request('/api/agent/access',{action:'restore',projectId:id,instanceId:p.blocks[0].instanceId});assert.equal(r.status,200);
+const reopened=await fetch(origin+'/api/agent/access',{method:'POST',headers:{Cookie:cookie,Origin:origin,'Content-Type':'application/json'},body:JSON.stringify({action:'open',projectId:id,instanceId:p.blocks[0].instanceId})});assert.equal(reopened.status,200);
+const currentAgentCookie=reopened.headers.get('set-cookie')?.split(';')[0];
+r=await request('/api/messages',{sender:'Admin',recipient:'Agent',projectId:id,instanceId:p.blocks[0].instanceId,content:'Please check in.'});assert.equal(r.status,200);assert.equal(r.data.wake.status,'waiting_for_model');
+let inbox=await (await fetch(origin+'/api/agent/workspace',{headers:{Cookie:currentAgentCookie}})).json();assert.ok(inbox.messages.some(x=>x.sender==='Admin'&&x.content==='Please check in.'));
+const peerMessage=await fetch(origin+'/api/agent/workspace',{method:'POST',headers:{Cookie:currentAgentCookie,Origin:origin,'Content-Type':'application/json'},body:JSON.stringify({action:'message',recipient:`Agent: ${id}/${p.blocks[1].instanceId}`,content:'QA, please check in.'})});assert.equal(peerMessage.status,200);assert.equal((await peerMessage.json()).wake.status,'waiting_for_model');
+r=await request('/api/factory',{action:'start',id,revision:p.revision});assert.equal(r.status,200);
+r=await request('/api/factory',{action:'pause',id,revision:p.revision});assert.equal(r.status,409);
+list=await request('/api/factory');p=list.data.projects.find(x=>x.id===id);
+r=await request('/api/factory',{action:'complete',id,revision:p.revision,blockId:p.blocks[1].id,output:'Cannot skip ahead'});assert.equal(r.status,409);
+r=await request('/api/models',{label:'Integration test model',model:'test-only-no-provider-calls',endpoint:'https://api.openai.com/v1',specialization:'Frontend',apiKey:'dummy-integration-key-not-a-real-secret',contextLimit:32000,enabled:false});assert.equal(r.status,200,JSON.stringify(r.data));const mid=r.data.id;
+r=await request('/api/models');const saved=r.data.models.find(x=>x.id===mid);assert.equal(saved.key_hint,'cret');assert.equal(saved.key_cipher,undefined);assert.equal(saved.apiKey,undefined);
+r=await request('/api/models',{id:mid,label:'Updated test model',model:saved.model,endpoint:saved.endpoint,specialization:'Backend',apiKey:'',contextLimit:64000,enabled:false});assert.equal(r.status,200);
+r=await request('/api/models',{label:'Bad endpoint',model:'test',endpoint:'http://127.0.0.1/v1',specialization:'General',apiKey:'dummy',contextLimit:32000});assert.equal(r.status,400);
+r=await request('/api/models',{action:'delete',id:mid},{Origin:'https://untrusted.invalid'});assert.equal(r.status,403);
+r=await request('/api/models',{action:'delete',id:mid});assert.equal(r.status,200);
+r=await request('/api/execute',{id});assert.equal(r.status,409);assert.equal(r.data.held,true);
+list=await request('/api/factory');p=list.data.projects.find(x=>x.id===id);assert.equal(p.status,'held');
+console.log('PASS: interview gate, automatic private agent identities and sign-in, access pause/restore, admin and peer message wake attempts, persistent ordered roles, stale revision rejection, sequential completion gate, encrypted/masked model CRUD, endpoint restriction, cross-origin rejection, missing-model hold.');
+const cleanup=spawnSync(process.execPath,['--import','./scripts/sites-env.mjs','./node_modules/wrangler/bin/wrangler.js','d1','execute','DB','--local','--config','dist/server/wrangler.json','--persist-to','.wrangler/state','--command',`DELETE FROM reports WHERE project_id='${id}'; DELETE FROM agent_messages WHERE project_id='${id}'; DELETE FROM agent_access WHERE project_id='${id}'; DELETE FROM nametags WHERE project_id='${id}'; DELETE FROM projects WHERE id='${id}';`],{cwd:process.cwd(),encoding:'utf8'});
+assert.equal(cleanup.status,0,cleanup.stderr||cleanup.stdout);
+

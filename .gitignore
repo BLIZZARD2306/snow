@@ -1,0 +1,74 @@
+# SNOW .gitignore
+# Anything listed here stays on your computer and never reaches GitHub.
+
+# ── Secrets: never publish ─────────────────────────────────────
+# MODEL_VAULT_KEY and other keys live here. Copy .env.example to start.
+.dev.vars*
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+api.txt
+mnotes.env
+
+# ── Your data: local database, chats, projects ─────────────────
+# Wrangler/Miniflare keep the local D1 database (users, projects, models, messages) here.
+/.wrangler/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.db-journal
+
+# ── Dependencies ───────────────────────────────────────────────
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# ── Build output and caches (rebuilt by npm run build / dev) ───
+/dist/
+/.next/
+/.vinext/
+/out/
+*.tsbuildinfo
+next-env.d.ts
+.eslintcache
+
+# ── Machine-local tool state ───────────────────────────────────
+/.sites-runtime/
+/.agents/
+/.codex/
+/.claude/
+/.vercel
+/outputs/
+/work/
+
+# ── Tests and scratch files ────────────────────────────────────
+/coverage
+*.tmp.*
+*.tmp
+tmp/
+
+# ── Logs ───────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ── OS and editor clutter ──────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp

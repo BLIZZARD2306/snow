@@ -1,0 +1,319 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2040" height="1800" viewBox="0 0 2040 1800"><rect width="2040" height="1800" fill="#FFFFFF"/><text x="40" y="38" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="900" fill="#111111" text-anchor="start"><tspan x="40" dy="0">AI FACTORY · ORCHESTRATION FLOW v2</tspan></text>
+<text x="40" y="60" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start"><tspan x="40" dy="0">How SNOW works now. Solid outline = in the original plan. Dashed outline + NEW = added since.</tspan></text>
+<rect x="1000" y="26" width="16" height="16" rx="3" fill="#2F6BFF" stroke="#111111" stroke-width="1.5"/>
+<text x="1022" y="39" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="1022" dy="0">Curator</tspan></text>
+<rect x="1087.4" y="26" width="16" height="16" rx="3" fill="#FFE600" stroke="#111111" stroke-width="1.5"/>
+<text x="1109.4" y="39" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="1109.4" dy="0">Manager</tspan></text>
+<rect x="1174.8000000000002" y="26" width="16" height="16" rx="3" fill="#6B2FD9" stroke="#111111" stroke-width="1.5"/>
+<text x="1196.8000000000002" y="39" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="1196.8000000000002" dy="0">Librarian</tspan></text>
+<rect x="1274.6000000000001" y="26" width="16" height="16" rx="3" fill="#FF4D00" stroke="#111111" stroke-width="1.5"/>
+<text x="1296.6000000000001" y="39" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="1296.6000000000001" dy="0">Build agents</tspan></text>
+<rect x="1393.0000000000002" y="26" width="16" height="16" rx="3" fill="#00A3A3" stroke="#111111" stroke-width="1.5"/>
+<text x="1415.0000000000002" y="39" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="1415.0000000000002" dy="0">QA</tspan></text>
+<rect x="1449.4000000000003" y="26" width="16" height="16" rx="3" fill="#8B0000" stroke="#111111" stroke-width="1.5"/>
+<text x="1471.4000000000003" y="39" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="1471.4000000000003" dy="0">Security</tspan></text>
+<rect x="1543.0000000000002" y="26" width="16" height="16" rx="3" fill="#FFB000" stroke="#111111" stroke-width="1.5"/>
+<text x="1565.0000000000002" y="39" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="1565.0000000000002" dy="0">Scheduler</tspan></text>
+<rect x="1642.8000000000002" y="26" width="16" height="16" rx="3" fill="#38BDF8" stroke="#111111" stroke-width="1.5"/>
+<text x="1664.8000000000002" y="39" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="1664.8000000000002" dy="0">Free check (no AI)</tspan></text>
+<rect x="1798.4" y="26" width="16" height="16" rx="3" fill="#C8F000" stroke="#111111" stroke-width="1.5"/>
+<text x="1820.4" y="39" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="1820.4" dy="0">Delivery</tspan></text>
+<g transform="translate(0,80)">
+<rect x="48" y="78" width="780" height="335" fill="#111111"/>
+<rect x="40" y="70" width="780" height="335" fill="#fff" stroke="#111111" stroke-width="3"/>
+<rect x="62" y="53" width="225.79999999999998" height="32" rx="7" fill="#E6E6E6"/>
+<text x="76" y="74" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#111111" text-anchor="start"><tspan x="76" dy="0">PHASE 1 · HUMAN COMMAND</tspan></text>
+<rect x="70" y="130" width="190" height="92" rx="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+<text x="165" y="156" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="165" dy="0">CHAT</tspan></text>
+<text x="165" y="175" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="165" dy="0">Everything happens here. Drop</tspan><tspan x="165" dy="13.44">files and images in.</tspan></text>
+<rect x="310" y="130" width="190" height="92" rx="6" fill="#2F6BFF" stroke="#111111" stroke-width="2"/>
+<text x="405" y="156" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="405" dy="0">CURATOR</tspan></text>
+<text x="405" y="175" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle"><tspan x="405" dy="0">Interviews you and writes the</tspan><tspan x="405" dy="13.44">grocery list.</tspan></text>
+<rect x="550" y="130" width="190" height="92" rx="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+<text x="645" y="156" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="645" dy="0">GROCERY LIST</tspan></text>
+<text x="645" y="175" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="645" dy="0">[Role] category, then item:</tspan><tspan x="645" dy="13.44">detail. One format.</tspan></text>
+<rect x="70" y="270" width="190" height="92" rx="6" fill="#FFB000" stroke="#111111" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="165" y="296" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="165" dy="0">SCHEDULER</tspan></text>
+<text x="165" y="315" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="165" dy="0">Reminders in chat: add, list,</tspan><tspan x="165" dy="13.44">done. Emails a daily report.</tspan></text>
+<rect x="214" y="261" width="38" height="18" rx="9" fill="#16A34A"/>
+<text x="233" y="274" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="233" dy="0">NEW</tspan></text>
+<path d="M310,281 v78 a95,11 0 0 0 190,0 v-78" fill="#D9D9D9" stroke="#111111" stroke-width="2"/>
+<ellipse cx="405" cy="281" rx="95" ry="11" fill="#EDEDED" stroke="#111111" stroke-width="2"/>
+<text x="405" y="308" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="405" dy="0">MASTER NOTES</tspan></text>
+<text x="405" y="324" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="405" dy="0">checklist templates (RAG)</tspan></text>
+<polyline points="260,176 310,176" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="310,176 301,180.95 301,171.05" fill="#111111"/>
+<polyline points="500,176 550,176" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="550,176 541,180.95 541,171.05" fill="#111111"/>
+<polyline points="165,222 165,270" fill="none" stroke="#111111" stroke-width="2.2" stroke-dasharray="7 5" stroke-linejoin="round"/>
+<polygon points="165,270 160.05,261 169.95,261" fill="#111111"/>
+<rect x="134.8" y="237" width="60.4" height="16" rx="4" fill="#fff"/>
+<text x="165" y="249" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#333" text-anchor="middle"><tspan x="165" dy="0">reminders</tspan></text>
+<polyline points="405,270 405,222" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="405,222 409.95,231 400.05,231" fill="#111111"/>
+<rect x="358" y="237" width="94" height="16" rx="4" fill="#fff"/>
+<text x="405" y="249" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#333" text-anchor="middle"><tspan x="405" dy="0">reads checklist</tspan></text>
+<rect x="868" y="78" width="520" height="335" fill="#111111"/>
+<rect x="860" y="70" width="520" height="335" fill="#fff" stroke="#111111" stroke-width="3"/>
+<rect x="882" y="53" width="260.2" height="32" rx="7" fill="#E6E6E6"/>
+<text x="896" y="74" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#111111" text-anchor="start"><tspan x="896" dy="0">PHASE 2 · LIBRARIAN SORTING</tspan></text>
+<rect x="890" y="130" width="190" height="92" rx="6" fill="#6B2FD9" stroke="#111111" stroke-width="2"/>
+<text x="985" y="156" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="985" dy="0">LIBRARIAN</tspan></text>
+<text x="985" y="175" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle"><tspan x="985" dy="0">Free. Fixes role names, sets</tspan><tspan x="985" dy="13.44">build order, adds QA and</tspan><tspan x="985" dy="13.44">Security.</tspan></text>
+<rect x="1130" y="130" width="190" height="92" rx="6" fill="#FFE600" stroke="#111111" stroke-width="2"/>
+<text x="1225" y="156" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="1225" dy="0">MANAGER</tspan></text>
+<text x="1225" y="175" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="1225" dy="0">Dispatches blocks and picks the</tspan><tspan x="1225" dy="13.44">best working model.</tspan></text>
+<path d="M890,281 v78 a95,11 0 0 0 190,0 v-78" fill="#D9D9D9" stroke="#111111" stroke-width="2"/>
+<ellipse cx="985" cy="281" rx="95" ry="11" fill="#EDEDED" stroke="#111111" stroke-width="2"/>
+<text x="985" y="308" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="985" dy="0">MASTER MEMORY</tspan></text>
+<text x="985" y="324" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="985" dy="0">long-term notes (RAG)</tspan></text>
+<path d="M1130,281 v78 a95,11 0 0 0 190,0 v-78" fill="#D9D9D9" stroke="#111111" stroke-width="2"/>
+<ellipse cx="1225" cy="281" rx="95" ry="11" fill="#EDEDED" stroke="#111111" stroke-width="2"/>
+<text x="1225" y="308" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="1225" dy="0">NAMETAGS + LESSONS</tspan></text>
+<text x="1225" y="324" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="1225" dy="0">roles, tools, mistakes learned</tspan></text>
+<rect x="1276" y="265" width="38" height="18" rx="9" fill="#16A34A"/>
+<text x="1295" y="278" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1295" dy="0">NEW</tspan></text>
+<polyline points="740,176 890,176" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="890,176 881,180.95 881,171.05" fill="#111111"/>
+<polyline points="1080,176 1130,176" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1130,176 1121,180.95 1121,171.05" fill="#111111"/>
+<polyline points="985,222 985,270" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="985,270 980.05,261 989.95,261" fill="#111111"/>
+<polygon points="985,222 989.95,231 980.05,231" fill="#111111"/>
+<polyline points="1225,222 1225,270" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1225,270 1220.05,261 1229.95,261" fill="#111111"/>
+<polygon points="1225,222 1229.95,231 1220.05,231" fill="#111111"/>
+<rect x="1428" y="78" width="560" height="335" fill="#111111"/>
+<rect x="1420" y="70" width="560" height="335" fill="#fff" stroke="#111111" stroke-width="3"/>
+<rect x="1442" y="53" width="191.4" height="32" rx="7" fill="#E6E6E6"/>
+<text x="1456" y="74" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#111111" text-anchor="start"><tspan x="1456" dy="0">PHASE 3 · BLUEPRINT</tspan></text>
+<rect x="1450" y="130" width="190" height="92" rx="6" fill="#FFFFFF" stroke="#111111" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1545" y="156" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="1545" dy="0">BLUEPRINT</tspan></text>
+<text x="1545" y="175" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="1545" dy="0">blueprint.json: pages, API</tspan><tspan x="1545" dy="13.44">fields, scripts, owners.</tspan><tspan x="1545" dy="13.44">Everyone builds to it.</tspan></text>
+<rect x="1594" y="121" width="38" height="18" rx="9" fill="#16A34A"/>
+<text x="1613" y="134" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1613" dy="0">NEW</tspan></text>
+<rect x="1690" y="130" width="190" height="92" rx="6" fill="#FFFFFF" stroke="#111111" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1785" y="156" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="1785" dy="0">BUILD ORDER</tspan></text>
+<text x="1785" y="175" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="1785" dy="0">Blueprint, Design, Backend,</tspan><tspan x="1785" dy="13.44">Frontend, Manager, QA, Security.</tspan></text>
+<rect x="1834" y="121" width="38" height="18" rx="9" fill="#16A34A"/>
+<text x="1853" y="134" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1853" dy="0">NEW</tspan></text>
+<rect x="1450" y="270" width="430" height="90" rx="6" fill="#FFF8D6" stroke="#111111" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1462" y="290" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="1462" dy="0">The Manager writes the blueprint before anyone builds. If it is not valid</tspan><tspan x="1462" dy="14.850000000000001">JSON with real pages, that model is rejected and the next one tries. Older</tspan><tspan x="1462" dy="14.850000000000001">projects get one automatically on Start.</tspan></text>
+<polyline points="1320,176 1450,176" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1450,176 1441,180.95 1441,171.05" fill="#111111"/>
+<polyline points="1640,176 1690,176" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1690,176 1681,180.95 1681,171.05" fill="#111111"/>
+<rect x="48" y="488" width="980" height="335" fill="#111111"/>
+<rect x="40" y="480" width="980" height="335" fill="#fff" stroke="#111111" stroke-width="3"/>
+<rect x="62" y="463" width="200" height="32" rx="7" fill="#E6E6E6"/>
+<text x="76" y="484" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#111111" text-anchor="start"><tspan x="76" dy="0">PHASE 4 · PRODUCTION</tspan></text>
+<rect x="62" y="520" width="740" height="130" fill="#C8F000" stroke="#111111" stroke-width="3"/>
+<text x="330" y="540" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#111111" text-anchor="start"><tspan x="330" dy="0">PRODUCTION START · one agent at a time, each reads the blueprint</tspan></text>
+<rect x="70" y="560" width="190" height="78" rx="6" fill="#FF4D00" stroke="#111111" stroke-width="2"/>
+<text x="165" y="586" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="165" dy="0">DESIGN</tspan></text>
+<text x="165" y="605" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle"><tspan x="165" dy="0">Tokens, base styles.</tspan></text>
+<rect x="310" y="560" width="190" height="78" rx="6" fill="#FF4D00" stroke="#111111" stroke-width="2"/>
+<text x="405" y="586" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="405" dy="0">BACKEND</tspan></text>
+<text x="405" y="605" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle"><tspan x="405" dy="0">API and data to the blueprint.</tspan></text>
+<rect x="550" y="560" width="190" height="78" rx="6" fill="#FF4D00" stroke="#111111" stroke-width="2"/>
+<text x="645" y="586" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="645" dy="0">FRONTEND</tspan></text>
+<text x="645" y="605" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle"><tspan x="645" dy="0">Pages that call the API.</tspan></text>
+<rect x="790" y="560" width="190" height="78" rx="6" fill="#38BDF8" stroke="#111111" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="885" y="586" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="885" dy="0">FREE CHECKS</tspan></text>
+<text x="885" y="605" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="885" dy="0">Project check + contract check,</tspan><tspan x="885" dy="13.44">after every agent.</tspan></text>
+<rect x="934" y="551" width="38" height="18" rx="9" fill="#16A34A"/>
+<text x="953" y="564" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="953" dy="0">NEW</tspan></text>
+<polyline points="260,599 310,599" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="310,599 301,603.95 301,594.05" fill="#111111"/>
+<polyline points="500,599 550,599" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="550,599 541,603.95 541,594.05" fill="#111111"/>
+<polyline points="740,599 790,599" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="790,599 781,603.95 781,594.05" fill="#111111"/>
+<rect x="310" y="690" width="430" height="100" rx="6" fill="#FFF8D6" stroke="#111111" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="322" y="710" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="322" dy="0">REQUESTS: an agent that needs something from another role asks for it.</tspan><tspan x="322" dy="14.850000000000001">SNOW adds it to that role's next block (max 6 a project), instead of</tspan><tspan x="322" dy="14.850000000000001">letting it edit their files.</tspan></text>
+<rect x="70" y="690" width="190" height="100" rx="6" fill="#EEF6FF" stroke="#111111" stroke-width="1.5" stroke-dasharray="0"/>
+<text x="82" y="710" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="82" dy="0">Each agent sees the file list,</tspan><tspan x="82" dy="14.850000000000001">the blueprint, and only the</tspan><tspan x="82" dy="14.850000000000001">files it needs.</tspan></text>
+<polyline points="1785,222 1785,462 165,462 165,560" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="165,560 160.05,551 169.95,551" fill="#333"/>
+<rect x="1068" y="488" width="920" height="335" fill="#111111"/>
+<rect x="1060" y="480" width="920" height="335" fill="#fff" stroke="#111111" stroke-width="3"/>
+<rect x="1082" y="463" width="131.2" height="32" rx="7" fill="#E6E6E6"/>
+<text x="1096" y="484" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#111111" text-anchor="start"><tspan x="1096" dy="0">AGENTIC LOOP</tspan></text>
+<rect x="1090" y="560" width="190" height="78" rx="6" fill="#FF1F4B" stroke="#111111" stroke-width="2"/>
+<text x="1185" y="586" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1185" dy="0">SPOTS AN ERROR</tspan></text>
+<text x="1185" y="605" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle"><tspan x="1185" dy="0">A free check, QA or Security</tspan><tspan x="1185" dy="13.44">flags a mistake.</tspan></text>
+<rect x="1330" y="560" width="190" height="78" rx="6" fill="#FFE600" stroke="#111111" stroke-width="2"/>
+<text x="1425" y="586" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="1425" dy="0">MANAGER</tspan></text>
+<text x="1425" y="605" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="1425" dy="0">Reflects: first answer,</tspan><tspan x="1425" dy="13.44">challenge it, final answer.</tspan></text>
+<polygon points="1665,548 1760,599 1665,650 1570,599" fill="#F5F5F5" stroke="#111111" stroke-width="2"/>
+<text x="1665" y="596.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="1665" dy="0">REVISION</tspan></text>
+<text x="1665" y="609.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="1665" dy="0">NEEDED?</tspan></text>
+<rect x="1800" y="560" width="150" height="78" rx="6" fill="#FF4D00" stroke="#111111" stroke-width="2"/>
+<text x="1875" y="586" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1875" dy="0">SAME AGENT</tspan></text>
+<text x="1875" y="605" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle"><tspan x="1875" dy="0">Small fix blocks,</tspan><tspan x="1875" dy="13.44">patient retries.</tspan></text>
+<rect x="1330" y="700" width="190" height="88" rx="6" fill="#FFFFFF" stroke="#111111" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1425" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="1425" dy="0">LESSONS</tspan></text>
+<text x="1425" y="745" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="1425" dy="0">One-line notes the agent and</tspan><tspan x="1425" dy="13.44">Manager see next time.</tspan></text>
+<rect x="1474" y="691" width="38" height="18" rx="9" fill="#16A34A"/>
+<text x="1493" y="704" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1493" dy="0">NEW</tspan></text>
+<rect x="1570" y="700" width="190" height="70" rx="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+<text x="1665" y="740" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="1665" dy="0">DISMISS AND CONTINUE</tspan></text>
+<polyline points="980,599 1040,599 1040,599 1090,599" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1090,599 1081,603.95 1081,594.05" fill="#333"/>
+<polyline points="1280,599 1330,599" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1330,599 1321,603.95 1321,594.05" fill="#111111"/>
+<polyline points="1520,599 1570,599" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1570,599 1561,603.95 1561,594.05" fill="#111111"/>
+<polyline points="1760,599 1800,599" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1800,599 1791,603.95 1791,594.05" fill="#16A34A"/>
+<rect x="1766.6" y="590" width="26.799999999999997" height="16" rx="4" fill="#fff"/>
+<text x="1780" y="602" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#16A34A" text-anchor="middle"><tspan x="1780" dy="0">yes</tspan></text>
+<polyline points="1665,650 1665,700" fill="none" stroke="#FF1F4B" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1665,700 1660.05,691 1669.95,691" fill="#FF1F4B"/>
+<rect x="1654.4" y="666" width="21.2" height="16" rx="4" fill="#fff"/>
+<text x="1665" y="678" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FF1F4B" text-anchor="middle"><tspan x="1665" dy="0">no</tspan></text>
+<polyline points="1425,638 1425,700" fill="none" stroke="#111111" stroke-width="2.2" stroke-dasharray="7 5" stroke-linejoin="round"/>
+<polygon points="1425,700 1420.05,691 1429.95,691" fill="#111111"/>
+<rect x="1403.2" y="660" width="43.599999999999994" height="16" rx="4" fill="#fff"/>
+<text x="1425" y="672" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#333" text-anchor="middle"><tspan x="1425" dy="0">learns</tspan></text>
+<polyline points="1875,560 1875,535 1185,535 1185,560" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1185,560 1180.05,551 1189.95,551" fill="#333"/>
+<rect x="1502.6" y="526" width="54.8" height="16" rx="4" fill="#fff"/>
+<text x="1530" y="538" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#333" text-anchor="middle"><tspan x="1530" dy="0">re-check</tspan></text>
+<rect x="48" y="898" width="1210" height="335" fill="#111111"/>
+<rect x="40" y="890" width="1210" height="335" fill="#fff" stroke="#111111" stroke-width="3"/>
+<rect x="62" y="873" width="268.79999999999995" height="32" rx="7" fill="#E6E6E6"/>
+<text x="76" y="894" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#111111" text-anchor="start"><tspan x="76" dy="0">PHASE 5 · CONNECT AND VERIFY</tspan></text>
+<rect x="70" y="950" width="190" height="92" rx="6" fill="#38BDF8" stroke="#111111" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="165" y="976" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="165" dy="0">ASSEMBLER</tspan></text>
+<text x="165" y="995" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="165" dy="0">No AI: base styles, one nav,</tspan><tspan x="165" dy="13.44">links, scripts, starter pages</tspan><tspan x="165" dy="13.44">from the blueprint.</tspan></text>
+<rect x="214" y="941" width="38" height="18" rx="9" fill="#16A34A"/>
+<text x="233" y="954" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="233" dy="0">NEW</tspan></text>
+<rect x="310" y="950" width="190" height="92" rx="6" fill="#FFE600" stroke="#111111" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="405" y="976" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="405" dy="0">MANAGER</tspan></text>
+<text x="405" y="995" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="405" dy="0">Integration: connects everything</tspan><tspan x="405" dy="13.44">into one app.</tspan></text>
+<rect x="454" y="941" width="38" height="18" rx="9" fill="#16A34A"/>
+<text x="473" y="954" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="473" dy="0">NEW</tspan></text>
+<rect x="550" y="950" width="150" height="92" rx="6" fill="#00A3A3" stroke="#111111" stroke-width="2"/>
+<text x="625" y="976" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="625" dy="0">QA</tspan></text>
+<text x="625" y="995" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle"><tspan x="625" dy="0">Checks the list and the</tspan><tspan x="625" dy="13.44">blueprint.</tspan></text>
+<rect x="750" y="950" width="170" height="92" rx="6" fill="#8B0000" stroke="#111111" stroke-width="2"/>
+<text x="835" y="976" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="835" dy="0">CYBERSECURITY</tspan></text>
+<text x="835" y="995" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle"><tspan x="835" dy="0">Auth, data, secrets.</tspan></text>
+<rect x="950" y="950" width="190" height="92" rx="6" fill="#C8F000" stroke="#111111" stroke-width="2"/>
+<text x="1045" y="976" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="1045" dy="0">SEND TO USER</tspan></text>
+<text x="1045" y="995" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="1045" dy="0">Preview with page picker,</tspan><tspan x="1045" dy="13.44">project check, zip.</tspan></text>
+<polyline points="260,996 310,996" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="310,996 301,1000.95 301,991.05" fill="#111111"/>
+<polyline points="500,996 550,996" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="550,996 541,1000.95 541,991.05" fill="#111111"/>
+<polyline points="700,996 750,996" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="750,996 741,1000.95 741,991.05" fill="#111111"/>
+<polyline points="920,996 950,996" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="950,996 941,1000.95 941,991.05" fill="#111111"/>
+<rect x="565" y="1090" width="190" height="70" rx="6" fill="#FF1F4B" stroke="#111111" stroke-width="2"/>
+<text x="660" y="1130" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="660" dy="0">FAILS → AGENTIC LOOP</tspan></text>
+<polyline points="625,1042 625,1090" fill="none" stroke="#FF1F4B" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="625,1090 620.05,1081 629.95,1081" fill="#FF1F4B"/>
+<rect x="586.4" y="1057" width="77.19999999999999" height="16" rx="4" fill="#fff"/>
+<text x="625" y="1069" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FF1F4B" text-anchor="middle"><tspan x="625" dy="0">max 2 rounds</tspan></text>
+<polyline points="885,638 885,860 165,860 165,950" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="165,950 160.05,941 169.95,941" fill="#333"/>
+<rect x="478" y="851" width="94" height="16" rx="4" fill="#fff"/>
+<text x="525" y="863" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#333" text-anchor="middle"><tspan x="525" dy="0">all agents done</tspan></text>
+<rect x="1298" y="898" width="690" height="335" fill="#111111"/>
+<rect x="1290" y="890" width="690" height="335" fill="#fff" stroke="#111111" stroke-width="3"/>
+<rect x="1312" y="873" width="200" height="32" rx="7" fill="#E6E6E6"/>
+<text x="1326" y="894" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#111111" text-anchor="start"><tspan x="1326" dy="0">PHASE 6 · REFLECTION</tspan></text>
+<rect x="1320" y="950" width="190" height="92" rx="6" fill="#6B2FD9" stroke="#111111" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1415" y="976" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1415" dy="0">LIBRARIAN</tspan></text>
+<text x="1415" y="995" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle"><tspan x="1415" dy="0">Files the finished project:</tspan><tspan x="1415" dy="13.44">brief, list, files, lessons.</tspan></text>
+<rect x="1464" y="941" width="38" height="18" rx="9" fill="#16A34A"/>
+<text x="1483" y="954" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1483" dy="0">NEW</tspan></text>
+<path d="M1560,957 v78 a90,11 0 0 0 180,0 v-78" fill="#D9D9D9" stroke="#111111" stroke-width="2"/>
+<ellipse cx="1650" cy="957" rx="90" ry="11" fill="#EDEDED" stroke="#111111" stroke-width="2"/>
+<text x="1650" y="984" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="1650" dy="0">MASTER MEMORY</tspan></text>
+<text x="1650" y="1000" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="1650" dy="0">filed per project</tspan></text>
+<rect x="1696" y="941" width="38" height="18" rx="9" fill="#16A34A"/>
+<text x="1715" y="954" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1715" dy="0">NEW</tspan></text>
+<rect x="1760" y="950" width="190" height="92" rx="6" fill="#EEF6FF" stroke="#111111" stroke-width="1.5" stroke-dasharray="0"/>
+<text x="1772" y="970" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="1772" dy="0">Next project: the Curator</tspan><tspan x="1772" dy="14.850000000000001">reads it back through the</tspan><tspan x="1772" dy="14.850000000000001">checklist.</tspan></text>
+<polyline points="1140,996 1270,996 1320,996" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1320,996 1311,1000.95 1311,991.05" fill="#333"/>
+<polyline points="1510,996 1560,996" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1560,996 1551,1000.95 1551,991.05" fill="#111111"/>
+<rect x="48" y="1308" width="1940" height="335" fill="#111111"/>
+<rect x="40" y="1300" width="1940" height="335" fill="#fff" stroke="#111111" stroke-width="3"/>
+<rect x="62" y="1283" width="268.79999999999995" height="32" rx="7" fill="#E6E6E6"/>
+<text x="76" y="1304" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#111111" text-anchor="start"><tspan x="76" dy="0">AGENT BOX LIFECYCLE · MODELS</tspan></text>
+<rect x="70" y="1360" width="160" height="80" rx="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+<text x="150" y="1386" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="150" dy="0">MODEL ADDED</tspan></text>
+<text x="150" y="1405" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="150" dy="0">Cloud, or Ollama / LM</tspan><tspan x="150" dy="13.44">Studio on this PC.</tspan></text>
+<rect x="270" y="1360" width="160" height="80" rx="6" fill="#00A3A3" stroke="#111111" stroke-width="2"/>
+<text x="350" y="1386" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="350" dy="0">FREE SCAN</tspan></text>
+<text x="350" y="1405" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle"><tspan x="350" dy="0">Reads the model list, no</tspan><tspan x="350" dy="13.44">tokens.</tspan></text>
+<polygon points="545,1352 620,1400 545,1448 470,1400" fill="#6B2FD9" stroke="#111111" stroke-width="2"/>
+<text x="545" y="1404" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="545" dy="0">HEALTHY?</tspan></text>
+<rect x="660" y="1360" width="200" height="80" rx="6" fill="#FFFFFF" stroke="#111111" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="760" y="1386" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="760" dy="0">READY POOL</tspan></text>
+<text x="760" y="1405" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="760" dy="0">Ranked: health, role, context,</tspan><tspan x="760" dy="13.44">local last, speed.</tspan></text>
+<rect x="814" y="1351" width="38" height="18" rx="9" fill="#16A34A"/>
+<text x="833" y="1364" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="833" dy="0">NEW</tspan></text>
+<rect x="900" y="1360" width="170" height="80" rx="6" fill="#FFE600" stroke="#111111" stroke-width="2"/>
+<text x="985" y="1386" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="985" dy="0">MANAGER PICKS</tspan></text>
+<text x="985" y="1405" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="985" dy="0">Best fit for this block.</tspan></text>
+<rect x="1110" y="1360" width="160" height="80" rx="6" fill="#FF4D00" stroke="#111111" stroke-width="2"/>
+<text x="1190" y="1386" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1190" dy="0">CALL MODEL</tspan></text>
+<text x="1190" y="1405" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle"><tspan x="1190" dy="0">Sized to its context</tspan><tspan x="1190" dy="13.44">window.</tspan></text>
+<polygon points="1385,1352 1460,1400 1385,1448 1310,1400" fill="#6B2FD9" stroke="#111111" stroke-width="2"/>
+<text x="1385" y="1404" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1385" dy="0">ANSWERED?</tspan></text>
+<rect x="1500" y="1360" width="150" height="80" rx="6" fill="#C8F000" stroke="#111111" stroke-width="2"/>
+<text x="1575" y="1386" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="1575" dy="0">OUTPUT</tspan></text>
+<text x="1575" y="1405" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="1575" dy="0">Goes to the free checks.</tspan></text>
+<rect x="1110" y="1500" width="160" height="80" rx="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+<text x="1190" y="1526" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#111111" text-anchor="middle"><tspan x="1190" dy="0">NEXT MODEL</tspan></text>
+<text x="1190" y="1545" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="1190" dy="0">Busy, rate-limited, too</tspan><tspan x="1190" dy="13.44">big or timed out.</tspan></text>
+<rect x="870" y="1500" width="200" height="80" rx="6" fill="#FF1F4B" stroke="#111111" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="970" y="1526" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="970" dy="0">ALL FAILED</tspan></text>
+<text x="970" y="1545" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle"><tspan x="970" dy="0">Wait 30 s, retry up to 3 rounds,</tspan><tspan x="970" dy="13.44">then hold and tell you.</tspan></text>
+<rect x="1024" y="1491" width="38" height="18" rx="9" fill="#16A34A"/>
+<text x="1043" y="1504" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="1043" dy="0">NEW</tspan></text>
+<rect x="470" y="1510" width="170" height="70" rx="6" fill="#FF1F4B" stroke="#111111" stroke-width="2"/>
+<text x="555" y="1536" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle"><tspan x="555" dy="0">FLAGGED</tspan></text>
+<text x="555" y="1555" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#fff" text-anchor="middle"><tspan x="555" dy="0">Needs attention.</tspan></text>
+<polyline points="230,1400 270,1400" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="270,1400 261,1404.95 261,1395.05" fill="#111111"/>
+<polyline points="430,1400 470,1400" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="470,1400 461,1404.95 461,1395.05" fill="#111111"/>
+<polyline points="620,1400 660,1400" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="660,1400 651,1404.95 651,1395.05" fill="#16A34A"/>
+<rect x="626.6" y="1391" width="26.799999999999997" height="16" rx="4" fill="#fff"/>
+<text x="640" y="1403" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#16A34A" text-anchor="middle"><tspan x="640" dy="0">yes</tspan></text>
+<polyline points="860,1400 900,1400" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="900,1400 891,1404.95 891,1395.05" fill="#111111"/>
+<polyline points="1070,1400 1110,1400" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1110,1400 1101,1404.95 1101,1395.05" fill="#111111"/>
+<polyline points="1270,1400 1310,1400" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1310,1400 1301,1404.95 1301,1395.05" fill="#111111"/>
+<polyline points="1460,1400 1500,1400" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1500,1400 1491,1404.95 1491,1395.05" fill="#16A34A"/>
+<rect x="1466.6" y="1391" width="26.799999999999997" height="16" rx="4" fill="#fff"/>
+<text x="1480" y="1403" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#16A34A" text-anchor="middle"><tspan x="1480" dy="0">yes</tspan></text>
+<polyline points="545,1448 545,1510" fill="none" stroke="#FF1F4B" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="545,1510 540.05,1501 549.95,1501" fill="#FF1F4B"/>
+<rect x="534.4" y="1470" width="21.2" height="16" rx="4" fill="#fff"/>
+<text x="545" y="1482" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FF1F4B" text-anchor="middle"><tspan x="545" dy="0">no</tspan></text>
+<polyline points="1385,1448 1385,1540 1270,1540" fill="none" stroke="#FF1F4B" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1270,1540 1279,1535.05 1279,1544.95" fill="#FF1F4B"/>
+<rect x="1316.9" y="1531" width="21.2" height="16" rx="4" fill="#fff"/>
+<text x="1327.5" y="1543" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FF1F4B" text-anchor="middle"><tspan x="1327.5" dy="0">no</tspan></text>
+<polyline points="1190,1500 1190,1440" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1190,1440 1194.95,1449 1185.05,1449" fill="#111111"/>
+<rect x="1162.6" y="1461" width="54.8" height="16" rx="4" fill="#fff"/>
+<text x="1190" y="1473" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#333" text-anchor="middle"><tspan x="1190" dy="0">try next</tspan></text>
+<polyline points="1110,1540 1070,1540" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="1070,1540 1079,1535.05 1079,1544.95" fill="#111111"/>
+<rect x="1059.8" y="1531" width="60.4" height="16" rx="4" fill="#fff"/>
+<text x="1090" y="1543" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#333" text-anchor="middle"><tspan x="1090" dy="0">none left</tspan></text>
+<text x="40" y="1650" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#444" text-anchor="start"><tspan x="40" dy="0">Unchanged from the original board and not redrawn here: the tier escalation policy (lower or local, once or always) and the Admin review inbox.</tspan></text>
+</g></svg>

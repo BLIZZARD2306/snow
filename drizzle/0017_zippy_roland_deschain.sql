@@ -1,0 +1,1 @@
+ALTER TABLE `projects` ADD `conversation_id` text;
